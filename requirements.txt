@@ -1,20 +1,42 @@
+# Core scientific stack
 numpy
 pandas
 matplotlib
+scipy
+
+# Machine Learning
 scikit-learn
 xgboost
 torch
+joblib
+
+# Feature engineering & Indicators
+ta
+
+# Data sources
 yfinance
-fyers_api
-python-dotenv
 requests
+
+# Trading APIs
+fyers_api
+
+# Config & Environment
+python-dotenv
 pydantic
+
+# Logging & Utilities
 loguru
 tqdm
 rich
-joblib
-ta
+
+# Optimization & Experiment Tracking
 optuna
 mlflow
+
+# Deployment / APIs
 fastapi
 uvicorn
+
+# Timezone / Scheduling (optional but helpful)
+pytz
+schedule
